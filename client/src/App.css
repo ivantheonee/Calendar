@@ -1,0 +1,10 @@
+/* client/src/App.css */
+.App {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}

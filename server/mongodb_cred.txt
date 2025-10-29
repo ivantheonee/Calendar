@@ -1,0 +1,5 @@
+ivanklammsteiner_db_user
+779szPLCVFGjpSRm
+
+
+connectionstring: mongodb+srv://ivanklammsteiner_db_user:S8WuTAMj84tSJXza@calendar.c5psbj0.mongodb.net/?appName=Calendar
